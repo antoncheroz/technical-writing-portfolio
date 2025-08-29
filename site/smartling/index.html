@@ -1,0 +1,1072 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="..">
+      
+      
+      
+      <link rel="icon" href="../favicon/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.18">
+    
+    
+      
+        <title>Пример работы. Smartling — практическое руководство для лингвистов - Антон Ознобихин</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+   <link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"/><style>
+    html.glightbox-open { overflow: initial; height: 100%; }
+    .gslide-title { margin-top: 0px; user-select: text; }
+    .gslide-desc { color: #666; user-select: text; }
+    .gslide-image img { background: white; }
+    .gscrollbar-fixer { padding-right: 15px; }
+    .gdesc-inner { font-size: 0.75rem; }
+    body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color);}
+    body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color);}
+    body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color);}</style> <script src="../assets/javascripts/glightbox.min.js"></script></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#smartling" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href=".." title="Антон Ознобихин" class="md-header__button md-logo" aria-label="Антон Ознобихин" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path fill="currentColor" d="M36.4 353.2c4.1-14.6 11.8-27.9 22.6-38.7l181.2-181.2 33.9-33.9 104 104 33.9 33.9-33.9 33.9-181.2 181.2c-10.7 10.7-24.1 18.5-38.7 22.6L30.4 510.6c-8.3 2.3-17.3 0-23.4-6.2S-1.4 489.3.9 481zm55.6-3.7c-4.4 4.7-7.6 10.4-9.3 16.6L58.6 453l86.9-24.1c6.4-1.8 12.2-5.1 17-9.7l-70.6-69.7zm354-146.1-104-104-34-33.9 44.9-44.9C366.4 7 384.8-.6 404-.6s37.6 7.6 51.1 21.2l35.7 35.7c13.6 13.6 21.2 32 21.2 51.1s-7.6 37.6-21.2 51.1l-44.9 44.9z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Антон Ознобихин
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Пример работы. Smartling — практическое руководство для лингвистов
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Антон Ознобихин" class="md-nav__button md-logo" aria-label="Антон Ознобихин" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path fill="currentColor" d="M36.4 353.2c4.1-14.6 11.8-27.9 22.6-38.7l181.2-181.2 33.9-33.9 104 104 33.9 33.9-33.9 33.9-181.2 181.2c-10.7 10.7-24.1 18.5-38.7 22.6L30.4 510.6c-8.3 2.3-17.3 0-23.4-6.2S-1.4 489.3.9 481zm55.6-3.7c-4.4 4.7-7.6 10.4-9.3 16.6L58.6 453l86.9-24.1c6.4-1.8 12.2-5.1 17-9.7l-70.6-69.7zm354-146.1-104-104-34-33.9 44.9-44.9C366.4 7 384.8-.6 404-.6s37.6 7.6 51.1 21.2l35.7 35.7c13.6 13.6 21.2 32 21.2 51.1s-7.6 37.6-21.2 51.1l-44.9 44.9z"/></svg>
+
+    </a>
+    Антон Ознобихин
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Резюме
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Пример работы. Smartling — практическое руководство для лингвистов
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Пример работы. Smartling — практическое руководство для лингвистов
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Введение
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Как читать это руководство?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Обзор возможностей ПО
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Как получить доступ к ПО и начать работу?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      Элементы интерфейса
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Элементы интерфейса">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      Стартовая страница
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      Окно редактора
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      Работа с сегментами
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Работа с сегментами">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ввод и сохранение перевода
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      Важные вспомогательные функции
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tm" class="md-nav__link">
+    <span class="md-ellipsis">
+      Обработка совпадений из TM
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      Вставка тегов
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      Вставка из истории правок
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      Проверка контекста
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      Вопросы к сегментам
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      Подстановка повторов
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      Сортировка и фильтрация строк
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      Настройка сочетаний клавиш
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tm_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Работа с TM
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      Работа с глоссарием
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      Проверка качества
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      Выгрузка текста
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Введение
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Как читать это руководство?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Обзор возможностей ПО
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Как получить доступ к ПО и начать работу?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      Элементы интерфейса
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Элементы интерфейса">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      Стартовая страница
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      Окно редактора
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      Работа с сегментами
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Работа с сегментами">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ввод и сохранение перевода
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      Важные вспомогательные функции
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tm" class="md-nav__link">
+    <span class="md-ellipsis">
+      Обработка совпадений из TM
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      Вставка тегов
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      Вставка из истории правок
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      Проверка контекста
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      Вопросы к сегментам
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      Подстановка повторов
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      Сортировка и фильтрация строк
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      Настройка сочетаний клавиш
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tm_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Работа с TM
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      Работа с глоссарием
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      Проверка качества
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      Выгрузка текста
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="smartling">Smartling — практическое руководство для лингвистов<a class="headerlink" href="#smartling" title="Permanent link">#</a></h1>
+<h2 id="_1">Введение<a class="headerlink" href="#_1" title="Permanent link">#</a></h2>
+<p>Из этого руководства вы узнаете, как переводить и редактировать тексты в программе <mark class="critic"><strong>Smartling</strong></mark>.</p>
+<p>Она относится к <abbr title="Computer-assisted translation, или автоматизация перевода.">CAT</abbr>-инструментам, в которых сегодня работают все письменные переводчики.</p>
+<p>Прочитав это руководство, вы:</p>
+<ol>
+<li>научитесь ориентироваться в интерфейсе;</li>
+<li>сможете эффективно пользоваться функциями для перевода и редактирования текстов;</li>
+<li>получите рекомендации, которые сделают жизнь проще.</li>
+</ol>
+<details class="warning">
+<summary>Прочтите перед началом работы</summary>
+<p><strong>Smartling</strong> — это не только <abbr title="Computer-assisted translation, или автоматизация перевода.">CAT</abbr>-инструмент, но и полноценная <abbr title="Translation Management System, или система управления переводами.">TMS</abbr>. На практике это означает, что он полезен как лингвистам, так и менеджерам проектов — последние пользуются функциями по управлению файлами и командой исполнителей.</p>
+<p>Цель этого документа — помочь работе переводчика и редактора, поэтому здесь не затрагиваются функции, необходимые менеджерам.</p>
+</details>
+<details class="abstract">
+<summary>Новичкам: что такое <abbr title="Computer-assisted translation, или автоматизация перевода.">CAT</abbr>-инструменты</summary>
+<p>Живописец в своей работе чаще всего полагается на карандаш или кисть, хирург — на скальпель, а письменные переводчики и редакторы не могут без <abbr title="Computer-assisted translation, или автоматизация перевода.">CAT</abbr>-инструментов.</p>
+<p><strong>На базовом уровне</strong> это компьютерные программы, которые разбивают электронный текст на отдельные предложения (называемые <ins>сегментами</ins>) и показывают переводчику удобную таблицу с двумя колонками: слева фразы на языке оригинала, а справа — на языке перевода.</p>
+<p>Сегодня это стандарт работы лингвиста. Такие решения не только сводят к минимуму риск «проглядеть» кусочки текста в ходе работы, но и дают множество удобных функций: встроенные глоссарии, которые подсвечивают значение и перевод слов прямо в тексте, а также память переводов и автоматические проверки, способные отлавливать орфографические и пунктуационные ошибки.</p>
+</details>
+<h2 id="_2">Как читать это руководство?<a class="headerlink" href="#_2" title="Permanent link">#</a></h2>
+<p>Есть два способа.</p>
+<p><ins>Если вы не знакомы со <strong>Smartling</strong></ins>: будет полезно пробежаться по тексту <strong>от начала и до конца</strong>. Вы узнаете о главной странице, которая появляется сразу после входа в учетную запись, затем познакомитесь с окном редактора, научитесь вводить и сохранять перевод и уже затем перейдете к более продвинутым функциям.</p>
+<p><ins>Если вы уже читали текст или работали со <strong>Smartling</strong></ins>: пользуйтесь этим документом как <strong>справочником</strong> и возвращайтесь к разделам при необходимости с помощью панели навигации или поиска.</p>
+<p>Кроме того, в тексте есть интерактивные элементы. Их структура описана ниже:</p>
+<ol>
+<li>Важная информация вынесена в цветные блоки. Как правило, они содержат полезные советы, информацию о технических проблемах или обзорные сведения о переводческой отрасли — последнее незаменимо для <strong>молодых специалистов</strong>.</li>
+<li>Все англоязычные аббревиатуры и элементы интерфейса выделены пунктирной линией. Если вы наведете курсор, то увидите перевод (на мобильном устройстве он выводится нажатием). Попробуйте на этом примере: <abbr title="Translation Management System, или система управления переводами.">TMS</abbr>.</li>
+<li>
+<p class="annotate">В аннотациях(1)(раскрываются по нажатию) приводятся сведения, которые помогают глубже разобраться в особенностях <strong>Smartling</strong>.</p>
+<ol>
+<li>Это пример аннотации.</li>
+</ol>
+</li>
+<li>
+<p>Все изображения можно увеличивать для удобного просмотра — для этого нажмите на одно из них. А чтобы вернуть изначальный размер, нажмите появившийся крестик в правом верхнем углу.</p>
+</li>
+<li>Основные разделы набраны обычным шрифтом, подразделы — курсивом.</li>
+</ol>
+<h2 id="_3">Обзор возможностей ПО<a class="headerlink" href="#_3" title="Permanent link">#</a></h2>
+<p><strong>Smartling</strong> поддерживает функции, которые редко встречаются в современных <abbr title="Computer-assisted translation, или автоматизация перевода.">CAT</abbr>-инструментах. Вот некоторые возможности этого решения:</p>
+<ul>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg></span> <strong>Визуальный контекст</strong>. В интерфейсе видна не только таблица «оригинал-перевод», но и финальная верстка документа. Так легче избежать случаев, когда перевод идет невпопад.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2h8l6 6v4.17c-.5-.11-1-.17-1.5-.17H6v2h7.81c-.55.58-1 1.25-1.31 2H6v2h6v.5c0 1.29.38 2.5 1 3.5H6a2 2 0 0 1-2-2V4c0-1.11.89-2 2-2m7 7h5.5L13 3.5zm5 5.5c1.11 0 2.11.45 2.83 1.17L22 14.5v4h-4l1.77-1.77A2.5 2.5 0 1 0 20 20h1.71A3.99 3.99 0 0 1 18 22.5c-2.21 0-4-1.79-4-4s1.79-4 4-4"/></svg></span> <strong>Память переводов, обновляемая в реальном времени</strong>. Не нужно опираться на устаревшие вхождения или запрашивать новые версии у клиента — <abbr title="Translation Memory, или память переводов.">TM</abbr> всегда содержит актуальные данные.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M1 3.5c0-.626.292-1.165.7-1.59.406-.422.956-.767 1.579-1.041C4.525.32 6.195 0 8 0s3.475.32 4.722.869c.622.274 1.172.62 1.578 1.04.408.426.7.965.7 1.591v9c0 .626-.292 1.165-.7 1.59-.406.422-.956.767-1.579 1.041C11.476 15.68 9.806 16 8 16c-1.805 0-3.475-.32-4.721-.869-.623-.274-1.173-.62-1.579-1.04-.408-.426-.7-.965-.7-1.591Zm1.5 0c0 .133.058.318.282.551.227.237.591.483 1.101.707C4.898 5.205 6.353 5.5 8 5.5s3.101-.295 4.118-.742c.508-.224.873-.471 1.1-.708.224-.232.282-.417.282-.55s-.058-.318-.282-.551c-.227-.237-.591-.483-1.101-.707C11.102 1.795 9.647 1.5 8 1.5s-3.101.295-4.118.742c-.508.224-.873.471-1.1.708-.224.232-.282.417-.282.55m0 4.5c0 .133.058.318.282.551.227.237.591.483 1.101.707C4.898 9.705 6.353 10 8 10s3.101-.295 4.118-.742c.508-.224.873-.471 1.1-.708.224-.232.282-.417.282-.55V5.724c-.241.15-.503.286-.778.407C11.475 6.68 9.805 7 8 7s-3.475-.32-4.721-.869a6 6 0 0 1-.779-.407Zm0 2.225V12.5c0 .133.058.318.282.55.227.237.592.484 1.1.708 1.016.447 2.471.742 4.118.742s3.102-.295 4.117-.742c.51-.224.874-.47 1.101-.707.224-.233.282-.418.282-.551v-2.275c-.241.15-.503.285-.778.406-1.247.549-2.917.869-4.722.869s-3.475-.32-4.721-.869a6 6 0 0 1-.779-.406"/></svg></span> <strong>Все клиентские требования у вас под рукой</strong>. Руководства по стилю, комментарии к сегментам и поиск по глоссарию доступны прямо в интерфейсе.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.7 7c.4-.4.4-1 0-1.4l-2.3-2.3c-.4-.4-1-.4-1.4 0l-1.8 1.8L19 8.9M3 17.2V21h3.8l11-11.1-3.7-3.8zM7 2v3h3v2H7v3H5V7H2V5h3V2z"/></svg></span> <strong>Удобства для работы с текстом</strong>. Комфортная среда со встроенными проверками качества, сочетаниями клавиш, автоподстановкой тегов и автосохранением после каждого сегмента.</li>
+</ul>
+<details class="abstract">
+<summary>Новичкам: что такое <abbr title="Translation Memory, или память переводов.">TM</abbr></summary>
+<p>Память переводов есть в подавляющем большинстве современных <abbr title="Computer-assisted translation, или автоматизация перевода.">CAT</abbr>-инструментов. По сути, это <strong>база данных</strong>: она «запоминает» все фразы, которые вы переводили раньше.</p>
+<p>Рассмотрим пример: если когда-то в тексте вам встретилась фраза «Привет, как дела?», то во всех последующих текстах программа будет подставлять для нее перевод автоматически. Удобно, не правда ли? Такой случай называется <strong>полным совпадением</strong>.</p>
+<p>А ещё совпадения бывают <strong>частичными</strong>. Представьте, что вам попалась фраза «Привет, как дела? Как работа?». В этом случае память переводов подставит первое предложение, а второе нужно будет перевести уже вручную. В итоге программа запомнит обе эти фразы.</p>
+</details>
+<details class="abstract">
+<summary>Новичкам: что такое теги</summary>
+<p>Если в тексте вам встретились теги, то, вероятно, вы работаете над переводом для веб-страницы.</p>
+<p>Теги — это кусочки программного кода. Обычно они нужны для того, чтобы правильно расположить текст на странице (например, сделать его заголовком или кнопкой). Они требуют <strong>особого внимания</strong>: если их расстановка внутри сегмента будет различаться в оригинале и переводе, это может привести к <strong>багам</strong> на стороне клиента.</p>
+<p>Посмотрите на изображение ниже. Оно поможет увидеть разницу между тем, как теги на языке HTML выглядят в тексте, и тем, во что они превращаются на финальной странице:</p>
+<p><a class="glightbox" href="../img/html_output.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Преобразование HTML" src="../img/html_output.png" /></a></p>
+</details>
+<h2 id="_4">Как получить доступ к ПО и начать работу?<a class="headerlink" href="#_4" title="Permanent link">#</a></h2>
+<p>Переводчик или редактор <strong>не могут</strong> начать работу самостоятельно — проекты назначаются менеджерами. Получив проект, лингвист входит в учетную запись (можно создать свою, но нередко её тоже предоставляет менеджер), выбирает проект и уже затем приступает к переводу.</p>
+<h2 id="_5">Элементы интерфейса<a class="headerlink" href="#_5" title="Permanent link">#</a></h2>
+<div class="admonition info">
+<p class="admonition-title">Примечание по языковой поддержке</p>
+<p>Интерфейс <strong>Smartling</strong> доступен только на английском языке. Если вы не владеете английским, не волнуйтесь: для всех кнопок, упомянутых в этом руководстве, есть перевод и (или) пояснения.</p>
+</div>
+<h3 id="_6"><em>Стартовая страница</em><a class="headerlink" href="#_6" title="Permanent link">#</a></h3>
+<p>Здесь видны проекты, которые вам назначил менеджер. Чтобы начать, нажмите кнопку <mark class="critic"><abbr title="Открыть">Open</abbr></mark> напротив нужного проекта.</p>
+<p><a class="glightbox" href="../img/starting_page.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Стартовая страница" src="../img/starting_page.png" /></a></p>
+<h3 id="_7"><em>Окно редактора</em><a class="headerlink" href="#_7" title="Permanent link">#</a></h3>
+<p>Здесь можно работать с текстом. Цифрами на изображении отмечены элементы интерфейса, на которые стоит обратить внимание.</p>
+<p><a class="glightbox" href="../img/editor_window.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Окно редактора" src="../img/editor_window.png" /></a></p>
+<ol>
+<li>Верхняя панель. Здесь можно воспользоваться <abbr title="Translation Memory, или память переводов.">TM</abbr> и глоссарием, посмотреть контекст текущего сегмента, выполнить проверку качества и скачать двуязычный файл.</li>
+<li>Область работы над сегментами.</li>
+<li>Панель <mark class="critic"><abbr title="Дополнительные сведения">Additional Details</abbr></mark>. Техническая информация по текущему сегменту (может пригодиться при проверке контекста).</li>
+<li>Панель <mark class="critic"><abbr title="Языковые ресурсы">Language Resources</abbr></mark>. Для текущего сегмента — совпадения с вхождениями из <abbr title="Translation Memory, или память переводов.">TM</abbr> и глоссария, а также машинный перевод.</li>
+<li>Панель <mark class="critic"><abbr title="Проверки качества">Quality Checks</abbr></mark>. Здесь перечислены ошибки, обнаруженные автоматически после подтверждения сегмента.</li>
+<li>Панель <mark class="critic"><abbr title="Проблемы">Issues</abbr></mark>. Вопросы к текущему сегменту, которые оставили вы или другие пользователи.</li>
+<li>Панель <mark class="critic"><abbr title="История">History</abbr></mark>. История правок в текущем сегменте.</li>
+<li>Нижняя панель. На ней видна шкала прогресса по количеству обработанных слов, название проекта и файла внутри него, а также этап, на котором находятся имеющиеся сегменты (определяется менеджером).</li>
+</ol>
+<h2 id="_8">Работа с сегментами<a class="headerlink" href="#_8" title="Permanent link">#</a></h2>
+<p>В этом разделе вы узнаете всё о том, как перевести или отредактировать текст.</p>
+<h3 id="_9"><em>Ввод и сохранение перевода</em><a class="headerlink" href="#_9" title="Permanent link">#</a></h3>
+<p>Нажмите левой кнопкой мыши на нужный сегмент, чтобы выбрать его. Затем введите новый текст в поле перевода или отредактируйте существующий и подтвердите сегмент.</p>
+<p class="annotate">Для подтверждения можно нажать галочку на панели, расположенной над сегментами, однако это удобнее сделать сочетанием клавиш <mark class="critic"><abbr title="Сохранить и перейти к следующей строке">Save and Next String</abbr></mark> — так вы сохраните перевод и автоматически перейдете к следующему сегменту.(1)После сохранения справа от сегмента появится зеленая галочка.</p>
+<ol>
+<li>О том, как настроить сочетания клавиш с учетом своих предпочтений, см. <a href="./#_17">соответствующий раздел</a> в этом руководстве.</li>
+</ol>
+<p><a class="glightbox" href="../img/save_and_next_string_command.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Сочетание Save and Next String" src="../img/save_and_next_string_command.png" /></a></p>
+<p>Иногда сегменты объединены в группы. Изучите следующее изображение:</p>
+<p><a class="glightbox" href="../img/single_and_group_segments.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Одиночные и групповые сегменты" src="../img/single_and_group_segments.png" /></a></p>
+<p>Если сегмент одиночный (выделен <strong>зеленым</strong>), его подтверждают как обычно, а если групповой (выделен <strong>оранжевым</strong>), то сначала обработайте все его части — их потребуется выбрать с помощью мыши — и лишь затем выполняйте сохранение.</p>
+<h3 id="_10"><em>Важные вспомогательные функции</em><a class="headerlink" href="#_10" title="Permanent link">#</a></h3>
+<p>Ознакомьтесь с черной панелью, расположенной над сегментами.</p>
+<p><a class="glightbox" href="../img/insertables.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Важные вспомогательные функции" src="../img/insertables.png" /></a></p>
+<p>С помощью этих кнопок можно сделать следующее.</p>
+<ol>
+<li>Изменить форматирование шрифта. Слева направо: полужирный шрифт, курсив, символы верхнего и нижнего индекса.</li>
+<li>Скопировать текст оригинала в поле перевода. Одиночный шеврон выполняет вставку для одного сегмента, а двойной — для нескольких (если сейчас выбрана группа сегментов).</li>
+<li>Изменить деление сегментов. Кнопка с двумя стрелками объединяет два сегмента, а кнопка с круговой стрелкой отменяет такие изменения.</li>
+<li>
+<p class="annotate">Вставить специальные символы. Нажав значок планеты, вы откроете обширный список со множеством значков. Есть отдельные кнопки для востребованных символов — перевода строки,(1)среднего и длинного тире, дефиса и символа новой строки.(2)</p>
+<ol>
+<li>Символ перевода строки соответствует тегу <code>&lt;br /&gt;</code> в HTML.</li>
+<li>Многие специальные символы можно поставить и без этой панели — для них зарезервированы отдельные сочетания клавиш.</li>
+</ol>
+</li>
+</ol>
+<p><a class="glightbox" href="../img/insertables_continued.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Важные вспомогательные функции — продолжение" src="../img/insertables_continued.png" /></a></p>
+<ol>
+<li>
+<p class="annotate">Переключить регистр и режим отображения тегов в текущем сегменте (компактный / с полным текстом тега).(1)</p>
+<ol>
+<li>Чтобы полнотекстовый режим работал для всех сегментов в файле, его нужно включить в настройках. Нажмите <mark class="critic"><abbr title="Настройки">Settings</abbr></mark> в правом верхнем углу страницы и выберите пункт <mark class="critic"><abbr title="Параметры">Preferences</abbr></mark>. Убедитесь, что включен параметр <mark class="critic"><abbr title="Показать значения тегов">Show tag values</abbr></mark> в разделе <mark class="critic"><abbr title="Параметры отображения">Display Options</abbr></mark>.</li>
+</ol>
+</li>
+<li>
+<p class="annotate">Откатить версию перевода(1)и сохранить текущий сегмент (при наведении курсора можно узнать сочетания клавиш для сохранения).</p>
+<ol>
+<li>Не рекомендуется, т. к. возвращает самую первую версию — зачастую это будет необработанный машинный перевод.</li>
+</ol>
+</li>
+</ol>
+<h3 id="tm"><em>Обработка совпадений из <abbr title="Translation Memory, или память переводов.">TM</abbr></em><a class="headerlink" href="#tm" title="Permanent link">#</a></h3>
+<p>Если справа от сегмента отображается процентное значение, то его текст полностью (100%) или частично (≤ 99%) подставился из <abbr title="Translation Memory, или память переводов.">TM</abbr>.</p>
+<div class="admonition info">
+<p class="admonition-title">Автоподстановка совпадений</p>
+<p>Эта функция <strong>Smartling</strong> работает как в большинстве других <abbr title="Computer-assisted translation, или автоматизация перевода.">CAT</abbr>-инструментов: полные совпадения, скорее всего, не потребуют правок, а в случае с частичными совпадениями в поле перевода подставляется вхождение из <abbr title="Translation Memory, или память переводов.">TM</abbr>, в котором не отражены изменения нового текста. При редактировании таких сегментов удобно сверяться с панелью <mark class="critic"><abbr title="Языковые ресурсы">Language Resources</abbr></mark> — там удаленный текст выделен красным цветом и зачеркнут, а новый обозначен зеленым.</p>
+</div>
+<h3 id="_11"><em>Вставка тегов</em><a class="headerlink" href="#_11" title="Permanent link">#</a></h3>
+<p>Чтобы вставить одиночный тег (имеют черный цвет), поставьте курсор на нужное место в поле перевода и нажмите левой кнопкой мыши по тегу из поля оригинала.</p>
+<p>Для вставки парного тега (имеют серый цвет) выделите в переводе слово или фразу, которые нужно в него заключить, и нажмите первый или второй элемент в поле оригинала.</p>
+<div class="admonition warning">
+<p class="admonition-title">Известная проблема</p>
+<p><strong>Smartling</strong> может упускать ошибки, когда между оригиналом и переводом не совпадает количество тегов. Такие ошибки легко отловить вручную с помощью следующего метода: нажмите <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f">F</kbd></span> (работает во всех популярных браузерах), наберите текст тега (<code>1</code>, <code>href</code>, <code>strong</code> или другой) и проверьте, что подсвеченное совпадает в обеих колонках.</p>
+</div>
+<p><a class="glightbox" href="../img/tag_insert.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Вставка тегов" src="../img/tag_insert.png" /></a></p>
+<h3 id="_12"><em>Вставка из истории правок</em><a class="headerlink" href="#_12" title="Permanent link">#</a></h3>
+<p>Если вы хотите вернуть одну из предыдущих версий перевода, воспользуйтесь панелью <mark class="critic"><abbr title="История">History</abbr></mark> в правом нижнем углу. Прокрутите список до нужного варианта и нажмите его левой кнопкой мыши.</p>
+<p><a class="glightbox" href="../img/history_panel.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Панель History" src="../img/history_panel.png" /></a></p>
+<h3 id="_13"><em>Проверка контекста</em><a class="headerlink" href="#_13" title="Permanent link">#</a></h3>
+<p>В <strong>Smartling</strong> есть несколько способов узнать контекст текущего сегмента. Если вам не хватает контекста, воспользуйтесь следующим алгоритмом:</p>
+<ol>
+<li>Прочитайте комментарий в оранжевой панели над сегментом.</li>
+<li>
+<p class="annotate">Просмотрите скриншот на вкладке <mark class="critic"><abbr title="Контекст">Context</abbr></mark> (расположена на верхней панели).(1)</p>
+<ol>
+<li>Полезно держать вкладку <mark class="critic"><abbr title="Контекст">Context</abbr></mark> открытой всегда, когда вы не пользуетесь <abbr title="Translation Memory, или память переводов.">TM</abbr> или глоссарием.</li>
+</ol>
+</li>
+<li>
+<p>Если нет ни комментария, ни скриншота, проверьте панель <mark class="critic"><abbr title="Дополнительные сведения">Additional Details</abbr></mark> справа сверху. Здесь есть полезная строка <code>Variant</code> — в ней иногда встречаются обозначения, по которым можно понять назначение строки (например, <abbr title="кнопка">button</abbr>, <abbr title="заголовок">header</abbr>, <abbr title="элемент выпадающего списка">dropdown item</abbr> и т. д.).</p>
+</li>
+</ol>
+<div class="admonition info">
+<p class="admonition-title">Если ничего не помогло</p>
+<p>Бывает, что контекста нет вообще — в этом случае попробуйте предложить максимально нейтральный вариант перевода.</p>
+</div>
+<h3 id="_14"><em>Вопросы к сегментам</em><a class="headerlink" href="#_14" title="Permanent link">#</a></h3>
+<p>Если вы хотите задать вопрос команде клиента, сделайте следующее:</p>
+<ol>
+<li>Нажмите <mark class="critic"><abbr title="Внести сведения о проблеме">Open New Issue</abbr></mark> на панели <mark class="critic"><abbr title="Проблемы">Issues</abbr></mark> справа.</li>
+<li>Выберите <mark class="critic"><abbr title="Текст оригинала">Source</abbr></mark> или <mark class="critic"><abbr title="Текст перевода">Translation</abbr></mark> в зависимости от того, к чему относится вопрос.</li>
+<li>Выберите категорию с помощью выпадающего меню <mark class="critic"><abbr title="Подтип проблемы">Issue Subtype</abbr></mark>.</li>
+<li>Сформулируйте вопрос в поле ввода. Вы также можете упомянуть конкретного пользователя в формате @имя-пользователя, чтобы он получил уведомление.</li>
+<li>Нажмите <mark class="critic"><abbr title="Сообщить о проблеме">Open this Issue</abbr></mark>.</li>
+</ol>
+<div class="admonition warning">
+<p class="admonition-title">Прежде чем задать вопрос</p>
+<p>Процедура может зависеть от конкретного клиента, поэтому сперва проконсультируйтесь с менеджером проекта.</p>
+</div>
+<h3 id="_15"><em>Подстановка повторов</em><a class="headerlink" href="#_15" title="Permanent link">#</a></h3>
+<p>Нажмите раскрывающееся меню <mark class="critic"><abbr title="Настройки">Settings</abbr></mark> в правом верхнем углу страницы и выберите пункт <mark class="critic"><abbr title="Параметры">Preferences</abbr></mark>. Убедитесь, что настройки в разделе <mark class="critic"><abbr title="Параметры автоподстановки">Auto-propagate options</abbr></mark> выставлены следующим образом:</p>
+<p><a class="glightbox" href="../img/propagate_options.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Параметры автоподстановки" src="../img/propagate_options.png" /></a></p>
+<div class="admonition tip">
+<p class="admonition-title">Почему это удобно?</p>
+<p>Нередки случаи, когда для двух одинаковых сегментов требуется разный перевод. Эти настройки дадут вам необходимый контроль: когда вы подтвердите сегмент, у которого есть повторы, <strong>Smartling</strong> отобразит окно, где вы сможете отдельно вставить и сохранить каждое вхождение в текущем файле.</p>
+</div>
+<h3 id="_16"><em>Сортировка и фильтрация строк</em><a class="headerlink" href="#_16" title="Permanent link">#</a></h3>
+<p>Ознакомьтесь с серой панелью, расположенной над сегментами.</p>
+<p><a class="glightbox" href="../img/grey_panel.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Серая панель" src="../img/grey_panel.png" /></a></p>
+<ol>
+<li>Кнопка <mark class="critic"><abbr title="Фильтры">Filters</abbr></mark> позволяет отобразить строки с определенным статусом или с вопросами.</li>
+<li>С помощью полей <mark class="critic"><abbr title="Текст оригинала">Source</abbr></mark> и <mark class="critic"><abbr title="Текст перевода">Target</abbr></mark> можно выполнять поиск по тексту в сегментах.</li>
+<li>Кнопка <mark class="critic"><abbr title="Найти и заменить">Find &amp; Replace</abbr></mark> позволяет заменить слово или фразу по всему тексту.</li>
+<li>
+<p class="annotate">Кнопка <mark class="critic"><abbr title="Сортировка">Sort</abbr></mark> сортирует сегменты в файле по заданному параметру.(1)</p>
+<ol>
+<li>Наиболее удобный вариант — <mark class="critic"><abbr title="Номер строки">String Number</abbr></mark>. Так сегменты будут идти в том порядке, в котором их привел клиент, а не, например, по алфавиту.</li>
+</ol>
+</li>
+<li>
+<p>Кнопка <mark class="critic"><abbr title="Показать заблокированные сегменты">Show Locked Strings</abbr></mark> отображает заблокированные сегменты (блокировка задается клиентом).</p>
+</li>
+</ol>
+<h2 id="_17">Настройка сочетаний клавиш<a class="headerlink" href="#_17" title="Permanent link">#</a></h2>
+<p class="annotate">Нажмите <mark class="critic"><abbr title="Настройки">Settings</abbr></mark> &gt; <mark class="critic"><abbr title="Сочетания клавиш">Keyboard Shortcuts</abbr></mark>. Далее вы сможете выбрать готовый профиль из выделенного <strong>оранжевым</strong> списка <mark class="critic"><abbr title="Профиль сочетаний клавиш">Keyboard Shortcut Profile</abbr></mark>(1)или выполнить точечную настройку:</p>
+<ol>
+<li>Полезно, если вы раньше работали с другими <abbr title="Computer-assisted translation, или автоматизация перевода.">CAT</abbr>-инструментами, например Trados или MemoQ.</li>
+</ol>
+<p><a class="glightbox" href="../img/shortcuts.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Сочетания клавиш" src="../img/shortcuts.png" /></a></p>
+<details class="info">
+<summary>Перевод сочетаний клавиш (нажмите для раскрытия)</summary>
+<ol>
+<li><abbr title="Сохранить и перейти к следующей несохраненной строке">Save and Next Unsaved String</abbr></li>
+<li><abbr title="Сохранить и перейти к следующей строке">Save and Next String</abbr></li>
+<li><abbr title="Сохранить перевод">Save Translation</abbr></li>
+<li><abbr title="Сохранить все переводы">Save All Translations</abbr></li>
+<li><abbr title="Отправить сохраненные переводы">Submit Saved Translations</abbr></li>
+<li><abbr title="Отправить все переводы">Submit All Translations</abbr></li>
+<li><abbr title="Следующая строка">Next String</abbr></li>
+<li><abbr title="Следующий сегмент">Next Segment</abbr></li>
+<li><abbr title="Следующая несохраненная строка">Next Unsaved String</abbr></li>
+<li><abbr title="Предыдущая строка">Previous String</abbr></li>
+<li><abbr title="Предыдущий сегмент">Previous Segment</abbr></li>
+<li><abbr title="Предыдущая несохраненная строка">Previous Unsaved String</abbr></li>
+</ol>
+</details>
+<p>Внесите изменения и нажмите <mark class="critic"><abbr title="Сохранить">Save</abbr></mark>.</p>
+<h2 id="tm_1">Работа с <abbr title="Translation Memory, или память переводов.">TM</abbr><a class="headerlink" href="#tm_1" title="Permanent link">#</a></h2>
+<p>Нажмите вкладку <mark class="critic"><abbr title="Искать по TM">Search TM</abbr></mark> в верхней части страницы.</p>
+<p><a class="glightbox" href="../img/tm_search.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Поиск по TM" src="../img/tm_search.png" /></a></p>
+<p>Для поиска введите нужный текст в поле с лупой и нажмите <span class="keys"><kbd class="key-enter">Enter</kbd></span>. Искать можно не только по тексту оригинала, но и в переводе (<mark class="critic"><abbr title="Искать в тексте перевода">Search Target</abbr></mark>). Кроме того, есть возможность:</p>
+<ol>
+<li>учитывать регистр (<mark class="critic"><abbr title="Учитывать регистр">Match Case</abbr></mark>);</li>
+<li>показать результаты, полностью соответствующие запросу (<mark class="critic"><abbr title="Полное соответствие">Exact Match</abbr></mark>);</li>
+<li>подставить текст из поля <mark class="critic"><abbr title="Текст перевода">Target</abbr></mark> в текущий сегмент, полностью заменив имеющийся перевод (<mark class="critic"><abbr title="Вставить">Insert</abbr> <abbr title="Translation Memory, или память переводов.">TM</abbr></mark>);</li>
+<li>ограничить даты появления вхождений, введя значения в полях <mark class="critic"><abbr title="Переведено после [даты]">Translated After</abbr></mark> и <mark class="critic"><abbr title="Переведено до [даты]">Translated Before</abbr></mark>.</li>
+</ol>
+<p>Галочка <mark class="critic"><abbr title="Только опубликованные">Published Only</abbr></mark> покажет только строки, перевод из которых уже утвержден клиентом.</p>
+<div class="admonition tip">
+<p class="admonition-title">Поиск без ввода с клавиатуры</p>
+<p>При поиске можно не вводить запрос вручную. Просто выделите слово или фразу в поле <mark class="critic"><abbr title="Текст оригинала">Source</abbr></mark> или <mark class="critic"><abbr title="Текст перевода">Target</abbr></mark> и нажмите вкладку <mark class="critic"><abbr title="Искать по TM">Search TM</abbr></mark>.</p>
+</div>
+<h2 id="_18">Работа с глоссарием<a class="headerlink" href="#_18" title="Permanent link">#</a></h2>
+<p>Термины из глоссария подсвечиваются в сегментах: просто наведите курсор на термин, подчеркнутый пунктирной линией. <strong>Smartling</strong> отобразит окошко с возможными вариантами перевода и комментариями от клиента (при наличии).</p>
+<p><a class="glightbox" href="../img/glossary_highlight.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Глоссарий" src="../img/glossary_highlight.png" /></a></p>
+<p class="annotate">Чтобы автоматически добавить термин в перевод, поставьте текстовый курсор в нужное место в колонке перевода (либо выделите текст или фразу, чтобы заменить их) и нажмите <mark class="critic"><abbr title="Вставить">Insert</abbr></mark>.(1)</p>
+<ol>
+<li>Такой способ экономит время, когда термин состоит более чем из одного слова.</li>
+</ol>
+<div class="admonition warning">
+<p class="admonition-title">Известная проблема</p>
+<p>У функции подсветки есть недостаток: если написание термина в тексте отличается от вхождения в глоссарии (например, single sign on вместо single sign-on), распознавание не сработает.</p>
+</div>
+<p>Термины можно искать и вручную. Для этого нажмите вкладку <mark class="critic"><abbr title="Глоссарий">Glossary</abbr></mark> в верхней части страницы и введите текст в поле с лупой.</p>
+<p><a class="glightbox" href="../img/glossary_highlignt.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Поиск в глоссарии" src="../img/glossary_highlignt.png" /></a></p>
+<h2 id="_19">Проверка качества<a class="headerlink" href="#_19" title="Permanent link">#</a></h2>
+<p>Проверить текст на ошибки можно двумя способами.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Посегментно</label><label for="__tabbed_1_2">Для всех сегментов сразу</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>Когда вы подтверждаете сегмент, <strong>Smartling</strong> автоматически проверяет его на предмет ошибок. При их наличии рядом с сегментом появляется восклицательный знак, цвет которого зависит от наиболее серьезной из найденных ошибок (черный, желтый или красный). На панели <mark class="critic"><abbr title="Проверки качества">Quality Checks</abbr></mark> для такого сегмента видно примерно следующее:</p>
+<p><a class="glightbox" href="../img/quality_checks_panel.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Панель Quality Checks" src="../img/quality_checks_panel.png" /></a></p>
+<p>Если ошибка ложноположительная, можно нажать крестик рядом с ней, чтобы <strong>Smartling</strong> её игнорировал. В противном случае внесите исправления и подтвердите сегмент повторно.</p>
+</div>
+<div class="tabbed-block">
+<p>Откройте вкладку <mark class="critic"><abbr title="Проверки качества">Quality Checks</abbr></mark> и нажмите <mark class="critic"><abbr title="Проверить сейчас">Check now</abbr></mark>. При этом будут проверены все сегменты в файле.</p>
+<p><a class="glightbox" href="../img/quality_checks_tab.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Вкладка Quality Checks" src="../img/quality_checks_tab.png" /></a></p>
+<p>Если ошибка ложноположительная, можно нажать крестик рядом с ней, чтобы <strong>Smartling</strong> её игнорировал. В противном случае внесите исправления и подтвердите сегмент повторно.</p>
+</div>
+</div>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Совет</p>
+<p>Проверку качества удобно выполнять по ходу работы. Если вы исправляете ошибки или отмечаете их как ложноположительные сразу после подтверждения сегмента, в конце вам останется лишь нажать кнопку <mark class="critic"><abbr title="Проверить сейчас">Check now</abbr></mark> и убедиться, что все сообщения просмотрены (они будут серыми и полупрозрачными).</p>
+</div>
+<h2 id="_20">Выгрузка текста<a class="headerlink" href="#_20" title="Permanent link">#</a></h2>
+<p>В конце работы можно скачать двуязычный файл с таблицей «оригинал-перевод». Для этого нажмите кнопку <mark class="critic"><abbr title="Экспорт для выполнения QA">QA Export</abbr></mark> и выберите формат <code>.csv</code> либо <code>.docx</code>.</p>
+<p><a class="glightbox" href="../img/qa_export.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Экспорт для выполнения QA" src="../img/qa_export.png" /></a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["content.tooltips"], "search": "../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.92b07e13.min.js"></script>
+      
+    
+  <script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(() => { lightbox.reload() });
+</script></body>
+</html>

@@ -1,0 +1,76 @@
+site_name: Антон Ознобихин
+theme:
+  name: material
+  language: ru
+  favicon: favicon/favicon.png
+  icon:
+   logo: fontawesome/solid/pencil
+  features:
+    - content.tooltips
+  palette: 
+
+    # Palette toggle for light mode
+    - scheme: default
+      toggle:
+        icon: material/brightness-7 
+        name: Switch to dark mode
+
+    # Palette toggle for dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+        
+watch:
+  - includes
+ 
+plugins:
+  - glightbox
+
+markdown_extensions:
+  
+  # Admonitions
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  
+  # Annotations
+  - attr_list
+  - md_in_html
+  - pymdownx.superfences
+  
+  #Icons, emojis
+  - attr_list
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+  # Formatting
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tilde
+  
+  # Tooltips
+  - abbr
+  - attr_list
+  - pymdownx.snippets:
+      auto_append:
+        - includes/abbreviations.md
+  
+  # Anchor links
+  - toc:
+      permalink: "#"
+      
+  # Keyboard keys
+  - pymdownx.keys
+  
+  # Content tabs
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  
+nav:
+  - Резюме: index.md
+  - Пример работы. Smartling — практическое руководство для лингвистов: smartling.md
